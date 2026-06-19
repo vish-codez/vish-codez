@@ -1,6 +1,6 @@
-# Hey there, I'm Vishwaa! 👋
+# Hey there, I'm Vishwaa! 
 
-### 🚀 Software Engineer | Data Science Enthusiast & Full-Stack Developer
+### Software Engineer | Data Science Enthusiast & Full-Stack Developer
 
 Welcome to my digital space! I am a passionate programmer who loves turning complex logic into clean, real-world solutions. Whether I'm architecting secure backend APIs or diving deep into data patterns to extract meaningful insights, I build things with purpose, scalability, and user impact in mind.
 
